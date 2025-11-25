@@ -1,0 +1,4 @@
+server.port: 8780
+spring.application.name: test-mvc-gateway-sse
+logging.level:
+  org.springframework.web: DEBUG

@@ -1,0 +1,14 @@
+server.port: 8790
+logging.level:
+  org.springframework.web: DEBUG
+spring:
+  application.name: test-reactive-gateway-sse
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: BACKEND_API
+              uri: http://localhost:8781
+              predicates:
+                - Path=/stream-sse-mvc

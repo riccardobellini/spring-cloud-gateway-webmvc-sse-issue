@@ -1,0 +1,4 @@
+server.port: 8781
+spring.application.name: api
+logging.level:
+  org.springframework.web: DEBUG
